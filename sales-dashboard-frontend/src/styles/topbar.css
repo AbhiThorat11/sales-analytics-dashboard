@@ -1,0 +1,15 @@
+.topbar {
+  height: 64px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topbar button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}

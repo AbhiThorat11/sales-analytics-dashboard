@@ -1,0 +1,59 @@
+.analytics-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.analytics-header {
+  margin-bottom: 24px;
+}
+
+.analytics-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.analytics-header p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* GRID */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+}
+
+/* CARD BASE */
+.analytics-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* CARD SIZES */
+.analytics-card.full {
+  grid-column: span 12;
+}
+
+.analytics-card.half {
+  grid-column: span 6;
+}
+
+/* CARD HEADINGS */
+.analytics-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .analytics-card.full,
+  .analytics-card.half {
+    grid-column: span 12;
+  }
+}
